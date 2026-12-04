@@ -1,8 +1,8 @@
-# Global Assets trend — OAuth Public Documentation
+# Personal YouTube Automations — OAuth Public Documentation
 
-This repository hosts the public reference pages required for the Google OAuth consent screen of **Global Assets trend**.
+This repository centralizes the public reference pages required for the Google OAuth consent screens of the owner's personal YouTube automation applications, including **Global Assets trend**.
 
-Global Assets trend is a private YouTube upload automation tool used exclusively by the account owner to manage and publish videos to the owner's own YouTube channels through Google OAuth 2.0 and the YouTube Data API.
+These private, internal automations are used exclusively by the account owner to upload, manage, and publish videos across the owner's own YouTube channels through Google OAuth 2.0 and the YouTube Data API. The automations may use multiple OAuth projects, credentials, and configurations to keep the owner's channels and workflows separate.
 
 ## Public pages
 

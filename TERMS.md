@@ -1,16 +1,16 @@
-# Terms of Service for Global Assets trend
+# Terms of Service for Personal YouTube Automations
 
 **Effective date:** December 4, 2026
 
 ## Private use
 
-Global Assets trend is private, internal software used exclusively by its owner to automate the management and publication of videos on the owner's own YouTube channels.
+The applications and automations covered by these terms, including Global Assets trend, are private, internal software used exclusively by their owner to automate the management and publication of videos across the owner's own YouTube channels. They may use multiple OAuth projects, credentials, and configurations belonging to the same owner.
 
 The software is not offered as a public service and is not licensed for use by third parties.
 
 ## Acceptable use
 
-Use of Global Assets trend must comply with the [YouTube Terms of Service](https://www.youtube.com/t/terms), the [YouTube API Services Terms of Service](https://developers.google.com/youtube/terms/api-services-terms-of-service), and applicable Google API policies.
+Use of these applications must comply with the [YouTube Terms of Service](https://www.youtube.com/t/terms), the [YouTube API Services Terms of Service](https://developers.google.com/youtube/terms/api-services-terms-of-service), and applicable Google API policies.
 
 The software must not be used for unlawful activity, unauthorized access, abuse of Google or YouTube services, or infringement of third-party rights.
 

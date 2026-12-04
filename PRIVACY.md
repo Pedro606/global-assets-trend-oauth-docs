@@ -1,22 +1,24 @@
-# Privacy Policy for Global Assets trend
+# Privacy Policy for Personal YouTube Automations
 
 **Effective date:** December 4, 2026
 
 ## Overview
 
-Global Assets trend is a private automation tool used exclusively by the owner of the Google account to manage and upload videos to the owner's own YouTube channels through Google OAuth 2.0 and the YouTube Data API.
+The applications and automations covered by this policy, including Global Assets trend, are private, internal tools used exclusively by the owner of the Google accounts to manage and publish videos on the owner's own YouTube channels through Google OAuth 2.0 and the YouTube Data API.
+
+These tools may operate across multiple channels and use multiple OAuth projects, credentials, and configurations belonging to the same owner.
 
 The application is not offered to the public and is not intended for use by third parties.
 
 ## Information and data handling
 
-Global Assets trend does not collect, sell, share, or store the personal data of third parties.
+These applications do not collect, store, sell, or share the personal data of third parties.
 
 The application accesses only the Google and YouTube account permissions authorized by the account owner and uses them solely to perform the owner's requested channel-management and video-upload operations.
 
 ## OAuth tokens
 
-OAuth access and refresh tokens are stored locally in the account owner's private environment. They are not sold or shared with third parties.
+OAuth access and refresh tokens are stored locally in the account owner's private environment. They are not included in this public repository, sold, or shared with third parties.
 
 The account owner may revoke the application's access at any time through the [Google Account permissions page](https://myaccount.google.com/permissions).
 
